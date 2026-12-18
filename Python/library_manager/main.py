@@ -44,7 +44,7 @@ for item in items:
     print(item.describe(), "-> late fee for 3 days: Rs", item.late_fee(3))
 
 
-# 4. Class attribute shared by all objects
+# Class attribute shared by all objects
 print("Total items created:", LibraryItem.total_items)
 
 
