@@ -1,0 +1,12 @@
+Alice borrowed: Book: Python 101 by A. Rao (ID 1)
+Could not borrow: Python 101 is not available for borrowing.
+Bob borrowed: Magazine: Python Magazine, Issue 100 (ID 2)
+Could not borrow: Bob has reached the borrowing limit of 1 items.
+Could not return: Python 101 is not in the borrowed list.
+Alice returned the book. Late fee: Rs 6
+Book: Python 101 by A. Rao (ID 1) -> late fee for 3 days: Rs 6
+Magazine: Python Magazine, Issue 100 (ID 2) -> late fee for 3 days: Rs 3
+DVD: Python DVD , 120  minutes (ID 3)  -> late fee for 3 days: Rs 15
+Total items created: 4
+Book Availability: True
+Book Availability: False
